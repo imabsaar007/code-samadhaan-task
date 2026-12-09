@@ -1,0 +1,37 @@
+:root { font-family: system-ui, sans-serif; color: #142e50; background: #f1f5fa; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: white; border-bottom: 1px solid #e0e8f1; }
+.container { width: min(100% - 2rem, 960px); margin: 0 auto; }
+header img { display: block; object-fit: contain; }
+main { padding: 56px 0 64px; }
+body::before { content: ''; position: absolute; inset: 70px 0 auto; height: 365px; background: linear-gradient(118deg, #173c70, #285e9d); z-index: -1; }
+h1 { margin: 0; color: white; font-size: clamp(2rem, 6vw, 3.45rem); letter-spacing: -.045em; line-height: 1.05; }
+h1 span { color: #97e5af; }
+.intro { color: #e0edfd; max-width: 540px; line-height: 1.55; margin: 16px 0 28px; }
+.calculator { background: white; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 28px; border-radius: 22px; box-shadow: 0 20px 45px #14365d20; }
+.calculator h2 { font-size: 1.2rem; margin: 0 0 20px; }
+.field { margin-bottom: 16px; }
+label { display: block; font-weight: 650; font-size: .9rem; margin-bottom: 6px; }
+.input-wrap { position: relative; }
+.input-wrap span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #485e78; pointer-events: none; font-size: .9rem; }
+input { width: 100%; padding: 12px 76px 12px 12px; border-radius: 9px; border: 1px solid #aebfd2; color: inherit; font: inherit; }
+input[aria-invalid=true] { border-color: #b3293c; }
+:focus-visible { outline: 3px solid #2d6abe; outline-offset: 2px; }
+.error { margin: 6px 0 0; color: #a02032; font-size: .85rem; }
+button { width: 100%; border: 0; border-radius: 9px; padding: 13px 16px; background: #137547; color: #fff; font: inherit; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; }
+button:hover { background: #0f603a; }
+.results { background: #edf4fb; border-radius: 15px; padding: 24px; min-width: 0; }
+dl { margin: 0; }
+dt { font-size: .9rem; font-weight: 650; }
+dd { margin: 6px 0 0; font-weight: 750; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.primary { background: #fff; border-radius: 12px; padding: 16px; }
+.primary dd { font-size: clamp(1.65rem, 4vw, 2.4rem); letter-spacing: -.04em; }
+.secondary { margin: 18px 0 0; padding: 0 0 18px; border-bottom: 1px solid #c6d6e7; }
+.secondary dd { font-size: 1.3rem; }
+.results p { color: #485e78; font-size: .875rem; line-height: 1.5; margin: 16px 0 0; }
+@media (max-width: 680px) {
+  main { padding-top: 36px; }
+  .calculator { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 20px; }
+  .results { padding: 18px; }
+}
